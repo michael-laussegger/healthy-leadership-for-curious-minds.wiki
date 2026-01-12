@@ -1,0 +1,1 @@
+Healthy Leadership for Curious Minds by Michael Laussegger & Gitte Klitgaard
