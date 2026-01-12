@@ -1,3 +1,4 @@
+# Healthy Leadership for Curious Minds
 Innovation comes from individuals with unique insight. We call them Curious Minds. They are driven by a deep desire to make sense of the world, to see things earlier, differently, and with greater nuance. Often, they combine high cognitive ability with hyperfocus, emotional sensitivity, and intensity, along with the challenges these traits bring.
 
 You will find them among pioneers, founders, researchers, artists, nerds, and adventurers. They are rarely limited by a lack of brilliance, but more often by the weight of their own intensity. Curious Minds are usually the first to spot dysfunctional systems, anticipate ethical collapse, and envision solutions to our most pressing problems. They believe the world can and should change for the better, yet too often lack the tools to lead that change without self-harm.
